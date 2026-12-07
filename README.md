@@ -227,6 +227,11 @@ This project is designed for learning purposes. Feel free to:
 - Submit pull requests
 - Report issues or suggest improvements
 
+## 👥 Contributors
+
+- [Vamsi Krishna Patnaik](https://github.com/vamsi-boi)
+- Srusti Padhy
+
 ## 📄 License
 
 MIT License - free to use for learning and development purposes.
